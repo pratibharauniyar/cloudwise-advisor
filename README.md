@@ -4,6 +4,14 @@ CloudWise is a service-model and cost advisor for the fictional ABES Cloud rate 
 
 > Educational simulator: every price is fictional and no cloud service is actually provisioned or billed.
 
+## Live deployment
+
+- Frontend: https://cloudwise-advisor-pi.vercel.app
+- Health check: https://cloudwise-advisor-pi.vercel.app/api/health
+- Public source: https://github.com/pratibharauniyar/cloudwise-advisor
+
+The current production deploy was published to the Vercel Hobby project from source files. The GitHub repository is public; automatic deploys on every push require connecting the GitHub login in Vercel.
+
 ## Features
 
 - Workload form with 24-hour requests-per-second profile, storage, egress, OS-control and campus-residency requirements.
