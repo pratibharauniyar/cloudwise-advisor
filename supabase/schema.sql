@@ -9,6 +9,9 @@ create table if not exists public.scenarios (
   created_at timestamptz not null default now()
 );
 alter table public.scenarios enable row level security;
+-- Supabase projects may grant broad default privileges to Data API roles.
+-- Remove those first, then expose only the operations the app uses.
+revoke all on table public.scenarios from anon, authenticated;
 grant select, insert on public.scenarios to anon;
 drop policy if exists "Anyone can view shared scenarios" on public.scenarios;
 create policy "Anyone can view shared scenarios" on public.scenarios for select to anon using (true);
