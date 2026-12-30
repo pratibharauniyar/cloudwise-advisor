@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1200 750] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5317 >>
+stream
+0.96 0.97 1 rg #0.96 0.97 1 RG 1.5 w 0 0 1200 750 re B
+0.078 0.153 0.275 rg BT /F2 27 Tf 55 705 Td (CloudWise - Application Architecture) Tj ET
+0.322 0.400 0.502 rg BT /F1 12 Tf 55 680 Td (Serverless workload estimator | fictional ABES Cloud pricing | no infrastructure is provisioned) Tj ET
+0.90 0.94 1 rg #0.76 0.83 0.93 RG 1.5 w 40 535 1120 115 re B
+0.322 0.400 0.502 rg BT /F2 10 Tf 60 625 Td (USER LAYER) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 75 555 220 52 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 75 577 220 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 89 587 Td (Evaluator / student) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 89 552 Td (Browser over HTTPS) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 450 555 300 52 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 450 577 300 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 464 587 Td (CloudWise web interface) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 464 552 Td (Next.js | React | TypeScript | Tailwind) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 865 555 220 52 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 865 577 220 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 879 587 Td (Charts and results) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 879 552 Td (Recharts | cost comparison) Tj ET
+0.31 0.45 0.66 RG 2 w 295 580 m 435 580 l S
+0.31 0.45 0.66 RG 2 w 435 580 m 427.01704569498645 584.1560125798734 l S
+0.31 0.45 0.66 RG 2 w 435 580 m 427.01704569498645 575.8439874201266 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 345 588 Td (HTTPS) Tj ET
+0.31 0.45 0.66 RG 2 w 750 580 m 850 580 l S
+0.31 0.45 0.66 RG 2 w 850 580 m 842.0170456949865 584.1560125798734 l S
+0.31 0.45 0.66 RG 2 w 850 580 m 842.0170456949865 575.8439874201266 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 780 588 Td (render) Tj ET
+0.92 0.97 0.95 rg #0.73 0.87 0.82 RG 1.5 w 40 320 1120 180 re B
+0.322 0.400 0.502 rg BT /F2 10 Tf 60 475 Td (APPLICATION LAYER | VERCEL HOBBY) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 65 350 300 100 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 65 420 300 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 79 430 Td (Next.js App Router) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 79 395 Td (Pages and interactive workload form) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 79 375 Td (Input: traffic, storage, egress, constraints) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 79 355 Td (Output: recommendation, charts, share links) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 450 350 300 100 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 450 420 300 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 464 430 Td (Estimate API | serverless) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 464 395 Td (POST /api/estimate) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 464 375 Td (Zod validation, pricing and scaling logic) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 464 355 Td (Returns recommendation, costs and metrics) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 835 350 300 100 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 835 420 300 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 849 430 Td (Scenario API | serverless) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 849 395 Td (POST/GET /api/scenarios) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 849 375 Td (Save and load shared scenarios) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 849 355 Td (GET /api/health deployment check) Tj ET
+0.31 0.45 0.66 RG 2 w 365 400 m 435 400 l S
+0.31 0.45 0.66 RG 2 w 435 400 m 427.01704569498645 404.15601257987333 l S
+0.31 0.45 0.66 RG 2 w 435 400 m 427.01704569498645 395.84398742012667 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 380 408 Td (estimate) Tj ET
+0.31 0.45 0.66 RG 2 w 750 400 m 820 400 l S
+0.31 0.45 0.66 RG 2 w 820 400 m 812.0170456949865 404.15601257987333 l S
+0.31 0.45 0.66 RG 2 w 820 400 m 812.0170456949865 395.84398742012667 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 765 408 Td (scenario) Tj ET
+0.31 0.45 0.66 RG 2 w 555 450 m 555 535 l S
+0.31 0.45 0.66 RG 2 w 555 535 m 550.8439874201266 527.0170456949865 l S
+0.31 0.45 0.66 RG 2 w 555 535 m 559.1560125798734 527.0170456949865 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 535 500.5 Td (JSON) Tj ET
+1 0.96 0.91 rg #0.93 0.84 0.70 RG 1.5 w 40 80 1120 190 re B
+0.322 0.400 0.502 rg BT /F2 10 Tf 60 245 Td (DATA LAYER | SUPABASE FREE PLAN) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 285 110 340 100 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 285 180 340 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 299 190 Td (Supabase project) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 299 155 Td (PostgreSQL | public.scenarios table) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 299 135 Td (RLS enabled | anonymous read/insert policies) Tj ET
+1 1 1 rg #b9c9e0 RG 1.5 w 735 110 340 100 re B
+0.09 0.23 0.45 rg #b9c9e0 RG 1.5 w 735 180 340 30 re B
+1.000 1.000 1.000 rg BT /F2 14 Tf 749 190 Td (Saved scenario record) Tj ET
+0.149 0.231 0.349 rg BT /F2 12 Tf 749 155 Td (Workload inputs + estimate JSON) Tj ET
+0.149 0.231 0.349 rg BT /F1 11 Tf 749 135 Td (UUID share URL: /scenario/{id}) Tj ET
+0.31 0.45 0.66 RG 2 w 625 160 m 720 160 l S
+0.31 0.45 0.66 RG 2 w 720 160 m 712.0170456949865 164.15601257987333 l S
+0.31 0.45 0.66 RG 2 w 720 160 m 712.0170456949865 155.84398742012667 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 652.5 168 Td (persist / fetch) Tj ET
+0.31 0.45 0.66 RG 2 w 985 350 m 985 295 l 455 295 l 455 220 l S
+0.322 0.400 0.502 rg BT /F1 9 Tf 705 302 Td (Supabase JS | server environment variables) Tj ET
+0.322 0.400 0.502 rg BT /F1 10 Tf 55 38 Td (Hosting: Vercel | Database: Supabase Postgres | Estimates use the fictional rate card in app code.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000252 00000 n 
+0000000322 00000 n 
+0000000397 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5766
+%%EOF

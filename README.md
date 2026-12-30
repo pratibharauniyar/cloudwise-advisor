@@ -96,11 +96,13 @@ System parameters: 70% target utilization, minimum one instance each hour, one-h
 
 - [ ] Live frontend URL and working `/api/health` URL.
 - [ ] Public GitHub repository with commits made during the hackathon window.
-- [ ] Architecture diagram and 2–3 minute demo video.
+- [x] [Architecture diagram (PDF)](docs/architecture.pdf) and editable [SVG source](docs/architecture.svg); 2–3 minute demo video.
 - [ ] README includes setup, API, cloud services per layer, zero-cost proof, and scaling to 800 concurrent users.
 - [ ] Declare AI tools used and confirm individual authorship in the submission form.
 
 ### Architecture and 800-user discussion
+
+See the [CloudWise architecture diagram](docs/architecture.pdf) for the browser, Vercel application and API routes, and Supabase database flow. The editable source is [`docs/architecture.svg`](docs/architecture.svg).
 
 The browser UI is served as a Next.js app from Vercel. The estimate and health routes run as stateless Next.js functions. Supabase Postgres stores saved scenarios; each request carries its own input, so the API does not depend on process memory. At 800 simultaneous users, serverless functions can handle independent estimation requests, while database connection limits, cold starts, and free-tier quotas are likely bottlenecks. Use bounded request validation, database pooling, caching for shared scenario reads, and load testing before real use. This is an assessment demo, not a production capacity guarantee.
 

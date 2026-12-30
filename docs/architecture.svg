@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7f9ff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+    <linearGradient id="head" x2="1"><stop stop-color="#173b73"/><stop offset="1" stop-color="#2764bd"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6 1 11z" fill="#5073a8"/></marker>
+    <style>
+      .title{font:700 38px Arial,sans-serif;fill:#142746}.sub{font:18px Arial,sans-serif;fill:#526680}.box{fill:#fff;stroke:#b9c9e0;stroke-width:2;rx:18}.band{fill:url(#head)}.h{font:700 21px Arial,sans-serif;fill:#fff}.b{font:17px Arial,sans-serif;fill:#263b59}.small{font:15px Arial,sans-serif;fill:#526680}.arrow{stroke:#5073a8;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:8 7}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <text x="70" y="78" class="title">CloudWise — Application Architecture</text>
+  <text x="70" y="112" class="sub">Serverless workload estimator · fictional ABES Cloud pricing · no infrastructure is provisioned</text>
+  <rect x="70" y="155" width="1460" height="150" rx="20" fill="#e5efff" stroke="#c1d4f2"/>
+  <text x="95" y="190" class="small">USER LAYER</text>
+  <rect x="115" y="210" width="290" height="70" class="box"/><text x="145" y="240" class="b">Evaluator / student</text><text x="145" y="264" class="small">Browser over HTTPS</text>
+  <rect x="590" y="210" width="420" height="70" class="box"/><text x="620" y="240" class="b">CloudWise web interface</text><text x="620" y="264" class="small">Next.js · React · TypeScript · Tailwind</text>
+  <rect x="1190" y="210" width="290" height="70" class="box"/><text x="1220" y="240" class="b">Charts and results</text><text x="1220" y="264" class="small">Recharts · cost comparison</text>
+  <path d="M405 245H575" class="arrow"/><text x="442" y="230" class="small">HTTPS</text>
+  <path d="M1010 245H1175" class="arrow"/><text x="1040" y="230" class="small">render</text>
+  <rect x="70" y="345" width="1460" height="270" rx="20" fill="#eaf7f3" stroke="#b9dfd4"/>
+  <text x="95" y="380" class="small">APPLICATION LAYER · VERCEL HOBBY</text>
+  <rect x="130" y="420" width="375" height="145" class="box"/><rect x="130" y="420" width="375" height="42" rx="16" class="band"/><text x="155" y="449" class="h">Next.js App Router</text><text x="155" y="493" class="b">Pages and interactive workload form</text><text x="155" y="521" class="small">Input: traffic, storage, egress, constraints</text><text x="155" y="545" class="small">Output: recommendations, charts, share links</text>
+  <rect x="610" y="420" width="375" height="145" class="box"/><rect x="610" y="420" width="375" height="42" rx="16" class="band"/><text x="635" y="449" class="h">Estimate API · serverless</text><text x="635" y="493" class="b">POST /api/estimate</text><text x="635" y="521" class="small">Zod validation → pricing and scaling logic</text><text x="635" y="545" class="small">Returns recommendation, costs, metrics</text>
+  <rect x="1090" y="420" width="375" height="145" class="box"/><rect x="1090" y="420" width="375" height="42" rx="16" class="band"/><text x="1115" y="449" class="h">Scenario API · serverless</text><text x="1115" y="493" class="b">POST/GET /api/scenarios</text><text x="1115" y="521" class="small">Save and load shared scenarios</text><text x="1115" y="545" class="small">GET /api/health for deployment check</text>
+  <path d="M317 305V405" class="arrow"/><text x="330" y="365" class="small">form data</text>
+  <path d="M505 492H595" class="arrow"/><text x="518" y="477" class="small">estimate</text>
+  <path d="M800 420V320" class="arrow"/><text x="815" y="370" class="small">JSON response</text>
+  <path d="M985 492H1075" class="arrow"/><text x="1000" y="477" class="small">scenario</text>
+  <rect x="70" y="655" width="1460" height="265" rx="20" fill="#fff5e8" stroke="#efd7b5"/>
+  <text x="95" y="690" class="small">DATA LAYER · SUPABASE FREE PLAN</text>
+  <rect x="390" y="735" width="405" height="135" class="box"/><rect x="390" y="735" width="405" height="42" rx="16" class="band"/><text x="415" y="764" class="h">Supabase project</text><text x="415" y="810" class="b">PostgreSQL · public.scenarios table</text><text x="415" y="840" class="small">RLS enabled · anonymous read/insert policies</text>
+  <rect x="915" y="735" width="405" height="135" class="box"/><rect x="915" y="735" width="405" height="42" rx="16" class="band"/><text x="940" y="764" class="h">Saved scenario record</text><text x="940" y="810" class="b">Workload inputs + estimate JSON</text><text x="940" y="840" class="small">UUID share URL: /scenario/{id}</text>
+  <path d="M1275 565V625H593V720" class="arrow"/><text x="1025" y="610" class="small">Supabase JS · server env vars</text>
+  <path d="M795 802H900" class="arrow"/><text x="812" y="786" class="small">persist / fetch</text>
+  <text x="70" y="960" class="small">Hosting: Vercel · Database: Supabase Postgres · Estimation is computed in application code from the fictional rate card.</text>
+</svg>
